@@ -5,15 +5,16 @@ This project analyzes customer data from a bank seeking to identify liability cu
 ## Project contents
 
 - `AIML_ML_Project_Full_Code_Notebook.html` - rendered notebook with exploratory analysis, code, and saved outputs.
+- `AIML_ML_Project_Full_Code_Notebook.ipynb` - interactive notebook with editable code and saved outputs, reconstructed from the HTML export.
 - `Loan_Modelling.csv` - 5,000 customer records with demographic, income, banking, and personal-loan response attributes.
 
 ## Analysis
 
 The notebook inspects and prepares the data, explores relationships with the personal-loan outcome, and evaluates classification approaches. Results should be interpreted as patterns in this dataset, not as evidence that any individual customer will accept a loan.
 
-## Viewing the notebook
+## Running the notebook
 
-Open the HTML file in a browser to read the executed notebook. The original `.ipynb` file is not included, so the HTML is a report rather than a directly rerunnable notebook.
+Open the `.ipynb` file in Jupyter to inspect or run the code. Its narrative cells preserve the rendered HTML from the source export. The HTML file remains a static reference for the original presentation and outputs. Re-running cells may require installing the notebook dependencies and adjusting data paths for your environment.
 
 ## Responsible use
 
